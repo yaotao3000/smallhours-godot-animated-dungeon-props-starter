@@ -1,0 +1,7 @@
+config_version=5
+
+[application]
+config/name="SmallHours 3D Animated Dungeon Props Starter"
+run/main_scene="res://demo/demo_dungeon_props.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.png"
